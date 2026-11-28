@@ -61,7 +61,7 @@ An issue is especially recommended for:
 ### Recommended versions
 
 - Python 3.12
-- Node.js 22.13 or a compatible newer Node 22 release
+- Node.js 22.22.2 or later in the 22.x line, or 24.15.0 or later in the 24.x line (CI and `nvm use`: `.nvmrc`)
 - npm
 - Git
 

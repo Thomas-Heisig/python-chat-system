@@ -34,7 +34,7 @@ Das Projekt befindet sich in aktiver Entwicklung. Unterstuetzt werden primar:
 ### 1) Voraussetzungen
 
 - Python 3.12
-- Node.js 22.13 oder neuer innerhalb der 22.x-Reihe
+- Node.js ab 22.22.2 in der 22.x-Reihe oder ab 24.15.0 in der 24.x-Reihe (CI und `nvm use`: `.nvmrc`)
 - npm
 - Git
 
