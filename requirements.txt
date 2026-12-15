@@ -1,7 +1,7 @@
 fastapi>=0.168.0
 uvicorn[standard]>=0.54.0
 pydantic>=2.14.4
-pydantic-settings>=2.16.3
+pydantic-settings>=2.16.4
 sqlalchemy[asyncio]>=2.1.9
 aiosqlite>=0.20.0
 python-multipart>=0.0.34
